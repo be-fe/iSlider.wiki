@@ -4,7 +4,6 @@
   - increased animation type , including(default, rotate, flip, depth, flow)
   - fixed interval looping bug (when window blur)
   - added overspread mode
-  - added preload module
   - added desktop support
   - optimized the code style
 
