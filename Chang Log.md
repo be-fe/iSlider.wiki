@@ -1,4 +1,4 @@
-##Changlog：
+##Chang Log
 - Mslider 1.1.0
 
   - increased animation type , including(default, rotate, flip, depth, flow)
