@@ -7,31 +7,31 @@ Sometimes, you will need some additional effects to help improve user experience
 
 # Getting Started
 
-_islider_index.js_ is a plugin for doing this. Firstly, please include after _islider.js_. 
+_islider_plugin.js_ is a plugin for doing this. Firstly, please include after _islider.js_. 
 
 Secondly, if you hope to make horizontal dots navigation menu for picture, please put code after the initialization of islider.
 
 ```
-var menuOpt = {
+var dotOpt = {
     top: ' ',
     width: '60%',
     diameter: '0.5em',
     borderColor: '#333',
 };
-islider.renderIndex(menuOpt);
+islider.renderDot(dotOpt);
 ```
 
 Afterwards, please add a callback function back in option object for islider:
 
 ```
 onslidechange: function(idx) {
-    islider.changeIndex();
+    islider.changeIndexDot();
 }
 ```
 
 If you prefer a vertical dots navigation menu, put the following code instead:
 ```
-var menuOpt = {
+var dotOpt = {
     isVertical: true,
     left: ' ',
     right: '0',
@@ -40,7 +40,7 @@ var menuOpt = {
     diameter: '0.5em'
 };
 
-islider.renderIndex(menuOpt);
+islider.renderDot(dotOpt);
 ```
 
 # More Customization
@@ -69,31 +69,31 @@ You may not be satisfactory with above explanation since it is too simple. You h
 
 # 开始部署
 
-_islider_index.js_ 是实现圆点状导航按钮的插件。首先，请将它包含在islider.js之后。
+_islider_plugin.js_ 是实现圆点状导航按钮的插件。首先，请将它包含在islider.js之后。
 
 然后，如果你希望给islider创建水平的导航按钮, 请将以下代码放在islider的初始化代码之后：
 
 ```
-var menuOpt = {
+var dotOpt = {
     top: ' ',
     width: '60%',
     diameter: '0.5em',
     borderColor: '#333',
 };
-islider.renderIndex(menuOpt);
+islider.renderDot(menuOpt);
 ```
 
 之后，请添加一个回调函数到islider的参数对象里面：
 
 ```
 onslidechange: function(idx) {
-    islider.changeIndex();
+    islider.changeIndexDot();
 }
 ```
 
 如果你更喜欢做垂直的按钮，请代之以下面的代码：
 ```
-var menuOpt = {
+var dotOpt = {
     isVertical: true,
     left: ' ',
     right: '0',
@@ -102,7 +102,7 @@ var menuOpt = {
     diameter: '0.5em'
 };
 
-islider.renderIndex(menuOpt);
+islider.renderDot(dotOpt);
 ```
 
 # 自定义
