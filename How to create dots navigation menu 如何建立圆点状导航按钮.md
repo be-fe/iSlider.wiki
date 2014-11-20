@@ -1,5 +1,5 @@
-[[ http://serverimg.qiniudn.com/isliderdom_dots.png | height = 250px ]]
-[[ http://serverimg.qiniudn.com/isliderpic_dots.png | height = 250px ]]
+[[ http://serverimg.qiniudn.com/isliderdom_dots.png | height = 450px ]]
+[[ http://serverimg.qiniudn.com/isliderpic_dots.png | height = 450px ]]
 
 # Introduction
 
