@@ -20,6 +20,15 @@ var menuOpt = {
 };
 islider.renderIndex(menuOpt);
 ```
+
+Afterwards, please add a callback function back in option object for islider:
+
+```
+onslidechange: function(idx) {
+                   islider.changeIndex();
+}
+```
+
 If you prefer a vertical dots navigation menu, put the following code instead:
 ```
 var menuOpt = {
@@ -73,6 +82,15 @@ var menuOpt = {
 };
 islider.renderIndex(menuOpt);
 ```
+
+之后，请添加一个回调函数到islider的参数对象里面：
+
+```
+onslidechange: function(idx) {
+                   islider.changeIndex();
+}
+```
+
 如果你更喜欢做垂直的按钮，请代之以下面的代码：
 ```
 var menuOpt = {
