@@ -34,14 +34,18 @@ islider.renderIndex(menuOpt);
 # More Customization
 You may not be satisfactory with above explanation since it is too simple. You hope to customize what you want. If so, you can change the option value provided below.
 
-@param {Object}      menuOpts                参数集         Options
-@param {Boolean}     menuOpts.isVertical     垂直/居中      Veritcal/Horizontal     
-@param {String}      menuOpts.width          宽度           width
-@param {String}      menuOpts.height         高度           height
-@param {String}      menuOpts.top            距高           top position
-@param {String}      menuOpts.bottom         距底           bottom position
-@param {String}      menuOpts.left           距左           left position
-@param {String}      menuOpts.right          距右           right position
-@param {String}      menuOpts.diameter       直径           diameter of points
-@param {String}      menuOpts.borderColor    边框颜色        color of border
-@param {String}      menuOpts.className      CSS类          css class
+
+
+|Option Type      |  Name                 |   Explanation          |
+|-----------------|-----------------------|------------------------|             
+|@param {Object}  |  menuOpts             |   Options              |
+|@param {Boolean} |  menuOpts.isVertical  |   Veritcal/Horizontal  |   
+|@param {String}  |  menuOpts.width       |   width                |
+|@param {String}  |  menuOpts.height      |   height               |
+|@param {String}  |  menuOpts.top         |   top position         |
+|@param {String}  |  menuOpts.bottom      |   bottom position      |
+|@param {String}  |  menuOpts.left        |   left position        |
+|@param {String}  |  menuOpts.right       |   right position       |
+|@param {String}  |  menuOpts.diameter    |   diameter of points   |
+|@param {String}  |  menuOpts.borderColor |   color of border      |
+|@param {String}  |  menuOpts.className   |   css class            |
