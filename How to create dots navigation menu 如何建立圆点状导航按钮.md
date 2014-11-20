@@ -25,7 +25,7 @@ Afterwards, please add a callback function back in option object for islider:
 
 ```
 onslidechange: function(idx) {
-                   islider.changeIndex();
+    islider.changeIndex();
 }
 ```
 
@@ -87,7 +87,7 @@ islider.renderIndex(menuOpt);
 
 ```
 onslidechange: function(idx) {
-                   islider.changeIndex();
+    islider.changeIndex();
 }
 ```
 
