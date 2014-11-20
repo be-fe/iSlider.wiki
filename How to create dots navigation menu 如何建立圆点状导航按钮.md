@@ -1,3 +1,6 @@
+![](http://serverimg.qiniudn.com/isliderdom_dots.png)
+![](http://serverimg.qiniudn.com/isliderpic_dots.png)
+
 # Introduction
 
 Sometimes, you will need some additional effects to help improve user experience of iSlider. One of them can be dots navigation menu. Please checkout demo/picture/picture_with_dots.html or demo/dom/slide_with_dots.html to see the effects.
