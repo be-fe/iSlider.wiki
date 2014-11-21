@@ -6,7 +6,7 @@ Navigation button seem to be another important plugin for sliders. Here is what 
 
 _islider_plugin.js_ works either for dots navigation menu or for navigation button. Firstly, please include it after _islider.js_. 
 
-Secondly, if you hope to make horizontal dots navigation button, please put code after the initialization of islider.
+Secondly, if you hope to make horizontal navigation button, please put code after the initialization of islider.
 
 ```
 var btnOpt = {
@@ -66,59 +66,64 @@ You may not be satisfactory with above explanation since it is too simple. You h
 
 # 介绍
 
-有时候，你需要更多的插件或者效果以改善islider的用户体验。其中一个可能是圆点状导航按钮。请查看demo/picture/picture_with_dots.html 或者 demo/dom/slide_with_dots.html 的具体效果。
+导航按钮是slider另一个重要的功能性插件。
 
 # 开始部署
 
-_islider_plugin.js_ 是实现圆点状导航按钮的插件。首先，请将它包含在islider.js之后。
+_islider_plugin.js_ 既可以建立圆点状导航按钮，也可以创建左右/上下导航按钮。首先，请先将islider_plugin.js包含在islider.js之后。
 
-然后，如果你希望给islider创建水平的导航按钮, 请将以下代码放在islider的初始化代码之后：
-
+然后，如果你希望建立水平导航按钮，请将下面的代码放在islider的初始化代码之后：
 ```
-var dotOpt = {
-    top: ' ',
-    width: '60%',
-    diameter: '0.5em',
-    borderColor: '#333',
+var btnOpt = {
+    isLooping: false,
+    isVertical: false,
+    width: '3em',
+    height: '3em',
+    backgroundColor: '#777',
+    border: '2px solid #fff'
 };
-islider.renderDot(menuOpt);
+
+islider.renderBtn(btnOpt);
 ```
 
-之后，请添加一个回调函数到islider的参数对象里面：
+接着，请在islider的参数对象里添加一个回调函数，并调用插件内的一changeIndexBtn函数：
 
 ```
 onslidechange: function(idx) {
-    islider.changeIndexDot();
+    islider.changeIndexBtn();
 }
 ```
 
-如果你更喜欢做垂直的按钮，请代之以下面的代码：
+如果你想将垂直的按钮置于有循环内容的islider内，可代之以下面的代码：
 ```
-var dotOpt = {
+var btnOpt = {
+    isLooping: true,
     isVertical: true,
-    left: ' ',
-    right: '0',
-    height: '20%',
-    borderColor: '#777',
-    diameter: '0.5em'
+    width: '3em',
+    height: '3em',
+    backgroundColor: '#777',
+    border: '2px solid #fff'
 };
 
-islider.renderDot(dotOpt);
+islider.renderBtn(btnOpt);
 ```
 
 # 自定义
 你可能还不满足于上面的例子。不用担心，我们提供了一系列的参数供你设置，你可以一直设置达致你最喜欢的效果为止。
 
-|参数类型          |  名称                 |   解释                 |
-|-----------------|-----------------------|------------------------|             
-|@param {Object}  |  menuOpts             |   参数              |
-|@param {Boolean} |  menuOpts.isVertical  |   垂直/水平  |   
-|@param {String}  |  menuOpts.width       |   宽度                |
-|@param {String}  |  menuOpts.height      |   高度               |
-|@param {String}  |  menuOpts.top         |   距高         |
-|@param {String}  |  menuOpts.bottom      |   距底      |
-|@param {String}  |  menuOpts.left        |   距左        |
-|@param {String}  |  menuOpts.right       |   距右       |
-|@param {String}  |  menuOpts.diameter    |   直径   |
-|@param {String}  |  menuOpts.borderColor |   边框颜色      |
-|@param {String}  |  menuOpts.className   |   css类            |
+
+
+|参数类型          |  名称                        |   解释          |
+|-----------------|------------------------------|------------------------|             
+|@param {Object}  |  menuOpts                    |   参数              |
+|@param {Boolean} |  menuOpts.isVertical         |   垂直/水平  | 
+|@param {Boolean} |  menuOpts.isLooping          |   循环      |  
+|@param {String}  |  menuOpts.width              |   宽度                |
+|@param {String}  |  menuOpts.height             |   高度               |
+|@param {String}  |  menuOpts.top                |   距高         |
+|@param {String}  |  menuOpts.bottom             |   距底      |
+|@param {String}  |  menuOpts.left               |   距左        |
+|@param {String}  |  menuOpts.right              |   距右       |
+|@param {String}  |  menuOpts.backgroundColor    |   背景颜色     |
+|@param {String}  |  menuOpts.border             |   边框样式      |
+|@param {String}  |  menuOpts.className          |   css类            |
