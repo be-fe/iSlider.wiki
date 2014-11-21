@@ -1,3 +1,5 @@
+[[ http://serverimg.qiniudn.com/islider-btn_nav.png | height = 450px ]]
+
 # Introduction
 
 Navigation button seem to be another important plugin for sliders. Here is what we have for developers.
