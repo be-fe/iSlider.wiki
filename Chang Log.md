@@ -1,6 +1,11 @@
 ##Chang Log
-- iSlider 1.1.0
+- iSlider 1.1.1
+  - Add image preload, load one more image when slideChange and renderHTML.
+  - Add scroll support, you can use origin scroll or iscroll in iSlider
+  - Add tap event, avoid click 300ms delay
+  - Add simple event bind, you can easy bind events without jQuery
 
+- iSlider 1.1.0
   - increased animation type , including(default, rotate, flip, depth, flow)
   - fixed interval looping bug (when window blur)
   - added overspread mode
