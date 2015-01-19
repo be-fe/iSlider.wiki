@@ -20,3 +20,26 @@ iSlider采用了固定3个`<li>`来展示内容，从而避免内容/图片过�
     islider = new iSlider(opts);
     islider.destroy();
 ````
+
+####打包
+islider追求的是最高的效率，但是又需要保证功能的多样，因此我们在1.1版本之后采用了AMD模块化组织代码，通过gulp打包工具build出不依赖AMD loader的版本。
+目前我们发布可用包放置在build文件夹下，其中islider.js是全功能包，islider_core.js是核心包。多数情况下，建议您使用核心包，以缩小体积，提升性能。  
+全功能包有以下额外的功能：
+- 动画效果
+- 图片缩放
+- 圆点导航
+- 左右按钮
+
+您也可以通过修改打包工具的配置，自定义功能：
+- 打开gulpfile.js   
+- 找到如下代码：   
+````   
+    amdClean({
+        'include': ['islider_core', 'plugins/islider_animate', 'plugins/islider_zoom', 'plugins/islider_button', 'plugins/islider_dot'],
+        'globalModules': ['iSlider'],
+        'outputFile': './build/islider.js'
+    });
+````
+- 修改include字段后的数组，选择您需要的插件。
+- 安装gulp，执行npm install
+- 执行gulp build命令，获得您自定义的islider.js
