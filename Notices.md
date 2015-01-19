@@ -17,9 +17,14 @@ iSlider采用了固定3个`<li>`来展示内容，从而避免内容/图片过�
 ####销毁islider，释放内存
 如果您制作的是一个单页应用，页面内容改变时可能需要销毁之前页面的内容，由于islider中进行了事件绑定，仅仅销毁页面元素无法清除islider的引用，islider提供了`destroy`方法来释放内存,例如:
 ````
+function scope() {
     islider = new iSlider(opts);
-    islider.destroy();
+    if (redirect) {
+        islider.destroy();
+    }
+}
 ````
+(注意：如果需要destroy，islider不能定义为全局变量，因为只有页面重载，全局变量才能被销毁。)
 
 ####打包
 islider追求的是最高的效率，但是又需要保证功能的多样，因此我们在1.1版本之后采用了AMD模块化组织代码，通过gulp打包工具build出不依赖AMD loader的版本。
