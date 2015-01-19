@@ -43,3 +43,13 @@ islider追求的是最高的效率，但是又需要保证功能的多样，因�
 - 修改include字段后的数组，选择您需要的插件。
 - 安装gulp，执行npm install
 - 执行gulp build命令，获得您自定义的islider.js
+
+####圆点导航与点击按钮
+如果您使用的是全功能包，或者您自定义的islider包含了这两个插件，才可以使用这两个功能。
+（注意：目前只有横向滑动加入了这两个功能）
+````
+islider = new iSlider(opts);
+islider.addBtn(); //添加左右点击按钮
+islider.addDot(); //添加圆点导航
+````
+您可以在islider.css中来修改按钮和圆点的样式。
