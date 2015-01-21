@@ -58,3 +58,13 @@ islider.addBtn(); //添加左右点击按钮
 islider.addDot(); //添加圆点导航
 ````
 您可以在islider.css中来修改按钮和圆点的样式。
+
+#### 图片缩放
+如果您使用的是全功能包，或者您自定义的islider包含了islider_zoom
+````
+islider = new iSlider({
+    wrap: wrap,
+    useZoom: true    //添加该配置项
+});
+````
+目前只有在缩放小于或等于正常尺寸时才可以继续滑动，如果处于放大状态，则不能滑动。
