@@ -1,4 +1,4 @@
-### 2.0 alpha 2015-08-18
+### iSlider 2.0 [2015-08-18]
 
 #### Optimization, bug fixes
 
