@@ -1,5 +1,3 @@
-## Chang Log
-
 ### 2.X alpha 2015-08-18
 
 #### Optimization, bug fixes
