@@ -2,7 +2,7 @@ iSlider采用了固定3个`<li>`来展示内容，从而避免内容/图片过�
 
 ####需要使用事件代理绑定事件
 在dom模式下，由于我们并没有将全部dom都加载到文档上，因此不能直接在dom内容上进行事件绑定
-如果你使用jQuery或者Zapto，可以使用delegate或者on方法中的事件代理，用islider最外层的`wrap`或者`wrap > ul `来代理内部元素的事件，如果您不准备采用第三方库，我们提供了一个简单的bind方法来帮助您代理事件：
+如果你使用jQuery或者Zepto，可以使用delegate或者on方法中的事件代理，用islider最外层的`wrap`或者`wrap > ul `来代理内部元素的事件，如果您不准备采用第三方库，我们提供了一个简单的bind方法来帮助您代理事件：
 ````
     islider = new iSlider(opts);
     islider.bind('click', '#test', function(){
